@@ -34,7 +34,7 @@ Before constructing the analytical model and visual layer, the raw activity log 
 - Integrity & Deduplication Audit: Verified zero blank rows and screened for duplicate log entries across promoter, date, outlet, and task combinations.
 - Data Type Standardization: Reformatted the Date column from text strings into true Excel Date serial values (M/D/YYYY) to guarantee accurate chronological sorting and date-based filtering, and validated numeric formatting for Tasks Completed, Completion Time (mins), and Quality Score (%).
 - Text Normalization: Standardized capitalization and trimmed trailing/leading whitespace across categorical fields (Promoter Name, Area, Outlet Name, Task Type, and Status) to prevent fragmented PivotTable groupings.
-## Detailed Findings & Analysis1.
+## Detailed Findings & Analysis.
  1. Baseline Campaign KPIsThree headline KPI cards anchor the executive view—Total Tasks Completed, Average Completion Time (mins), and Average Quality Score (%)—allowing leadership to immediately benchmark overall output volume against speed and service quality.
   2. Activity Concentration by Outlet & Task TypeVisualization: PivotTable (Rows = Outlet Name, Columns = Task Type, Values = Sum of Tasks Completed) paired with a Clustered Column Chart.   Analysis: Retail outlets with high weekend and commuter traffic—such as Grand Square Ikeja, Justrite Yaba, Ebeano Supermarket Lekki, and SPAR Ikorodu—lead total task output. Breaking down activity by task type reveals that high totals in these stores are heavily propelled by bulk sample distribution runs, whereas neighborhood stores rely more evenly on routine outlet visits and compliance checks.
   3. Promoter Efficiency & Turnaround Time. Visualization: PivotTable (Rows = Promoter Name, Values = Average of Completion Time (mins)) paired with a horizontal Bar Chart.   Analysis: Sorting promoters by average completion duration exposes clear operational pacing differences. Promoters assigned a higher mix of complex Product Demos naturally register higher average minutes, but peer-to-peer comparison within identical task categories highlights specific individuals taking 15–20 minutes longer than the team benchmark without a corresponding lift in quality score.
@@ -42,10 +42,10 @@ Before constructing the analytical model and visual layer, the raw activity log 
 
 ## Recommendations
 --Rebalance Peak-Hour Demo Assignments: Cap consecutive Product Demo assignments per shift in high-volume stores (Grand Square Ikeja, Ebeano Lekki) and pair them with faster Compliance Checks to prevent end-of-day Overdue rollovers.   
---Targeted Promoter Coaching: Pair promoters showing slower completion times and lower quality scores (e.g., in Ikorodu and Ajah) with top-performing peers (such as Chuka Obi, Kelvin Eze, or Fatima Sule) to standardize demo scripts and shelf-audit checklists.
---Monday Backlog Triage Protocol: Use the dashboard's Area Slicer at the start of every 
---Monday call to filter for Overdue and Pending tasks by zone, assigning 24-hour resolution targets before launching new sampling waves. 
---Separate Volume vs. Touchpoint Metrics: Track Samples Distributed (unit volume) alongside single-count activities (Demos, Visits, Checks) so high sample counts do not mask low demo completion rates at key outlets.
+--Targeted Promoter Coaching: Pair promoters showing slower completion times and lower quality scores (e.g., in Ikorodu and Ajah) with top-performing peers (such as Chuka Obi, Kelvin Eze, or Fatima Sule) to standardize demo scripts and shelf-audit checklist
+-- Monday Backlog Triage Protocol: Use the dashboard's Area Slicer at the start of every 
+-- Monday call to filter for Overdue and Pending tasks by zone, assigning 24-hour resolution targets before launching new sampling waves. 
+-- Separate Volume vs. Touchpoint Metrics: Track Samples Distributed (unit volume) alongside single-count activities (Demos, Visits, Checks) so high sample counts do not mask low demo completion rates at key outlets.
 
 ## Tools Used
 Microsoft Excel: Data cleaning, text standardization, structured Excel Tables, PivotTables, KPI summary cards, PivotCharts (Clustered Column, Bar, and Donut), and interactive Slicer configuration.
